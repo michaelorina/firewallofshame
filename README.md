@@ -2,7 +2,7 @@
 
 A playful, professional password coach. Enter a password, get a witty roast based on patterns or randomness, and instantly generate stronger or themed passwords — all fully client‑side.
 
-![Screenshot placeholder](public/window.svg)
+![Screenshot placeholder](public/window.png)
 
 ### Highlights
 - Fully client‑side — no API calls, no data leaves your browser
